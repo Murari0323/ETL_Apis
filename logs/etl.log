@@ -1,0 +1,116 @@
+2025-12-11 10:39:50,156 - ERROR - FAILED attempt 1 for https://api.swiftshipexpress.in/v1/deliveries/live: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/deliveries/live (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001CA5BD85550>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:39:52,165 - ERROR - FAILED attempt 2 for https://api.swiftshipexpress.in/v1/deliveries/live: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/deliveries/live (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001CA5BD4AC10>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:39:54,168 - ERROR - FAILED attempt 3 for https://api.swiftshipexpress.in/v1/deliveries/live: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/deliveries/live (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001CA5BD4A5D0>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:39:56,169 - ERROR - FINAL FAILURE fetching https://api.swiftshipexpress.in/v1/deliveries/live
+2025-12-11 10:39:56,263 - ERROR - FAILED attempt 1 for https://api.swiftshipexpress.in/v1/traffic/routes: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/traffic/routes (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001CA5BD4AD50>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:39:58,265 - ERROR - FAILED attempt 2 for https://api.swiftshipexpress.in/v1/traffic/routes: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/traffic/routes (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001CA5BD49E50>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:40:00,268 - ERROR - FAILED attempt 3 for https://api.swiftshipexpress.in/v1/traffic/routes: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/traffic/routes (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001CA5BD496D0>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:40:02,268 - ERROR - FINAL FAILURE fetching https://api.swiftshipexpress.in/v1/traffic/routes
+2025-12-11 10:41:14,517 - ERROR - FAILED attempt 1 for https://api.swiftshipexpress.in/v1/deliveries/live: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/deliveries/live (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020AE81B5550>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:41:16,522 - ERROR - FAILED attempt 2 for https://api.swiftshipexpress.in/v1/deliveries/live: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/deliveries/live (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020AE8176C10>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:41:18,526 - ERROR - FAILED attempt 3 for https://api.swiftshipexpress.in/v1/deliveries/live: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/deliveries/live (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020AE81765D0>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:41:20,527 - ERROR - FINAL FAILURE fetching https://api.swiftshipexpress.in/v1/deliveries/live
+2025-12-11 10:41:20,690 - ERROR - FAILED attempt 1 for https://api.swiftshipexpress.in/v1/traffic/routes: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/traffic/routes (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020AE8176D50>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:41:22,692 - ERROR - FAILED attempt 2 for https://api.swiftshipexpress.in/v1/traffic/routes: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/traffic/routes (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020AE8175E50>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:41:24,696 - ERROR - FAILED attempt 3 for https://api.swiftshipexpress.in/v1/traffic/routes: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/traffic/routes (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020AE81756D0>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:41:26,697 - ERROR - FINAL FAILURE fetching https://api.swiftshipexpress.in/v1/traffic/routes
+2025-12-11 10:43:23,097 - ERROR - FAILED attempt 1 for https://api.swiftshipexpress.in/v1/deliveries/live: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/deliveries/live (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023274955550>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:43:25,111 - ERROR - FAILED attempt 2 for https://api.swiftshipexpress.in/v1/deliveries/live: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/deliveries/live (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023274912C10>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:43:27,116 - ERROR - FAILED attempt 3 for https://api.swiftshipexpress.in/v1/deliveries/live: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/deliveries/live (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000232749125D0>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:43:29,117 - ERROR - FINAL FAILURE fetching https://api.swiftshipexpress.in/v1/deliveries/live
+2025-12-11 10:43:29,281 - ERROR - FAILED attempt 1 for https://api.swiftshipexpress.in/v1/traffic/routes: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/traffic/routes (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023274912D50>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:43:31,283 - ERROR - FAILED attempt 2 for https://api.swiftshipexpress.in/v1/traffic/routes: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/traffic/routes (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023274911E50>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:43:33,285 - ERROR - FAILED attempt 3 for https://api.swiftshipexpress.in/v1/traffic/routes: HTTPSConnectionPool(host='api.swiftshipexpress.in', port=443): Max retries exceeded with url: /v1/traffic/routes (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000232749116D0>: Failed to resolve 'api.swiftshipexpress.in' ([Errno 11001] getaddrinfo failed)"))
+2025-12-11 10:43:35,287 - ERROR - FINAL FAILURE fetching https://api.swiftshipexpress.in/v1/traffic/routes
+2025-12-11 11:24:51,946 - ERROR - ERROR for Delhi (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Delhi
+2025-12-11 11:24:53,820 - ERROR - ERROR for Delhi (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Delhi
+2025-12-11 11:24:56,196 - ERROR - ERROR for Delhi (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Delhi
+2025-12-11 11:25:00,764 - ERROR - ERROR for Bengaluru (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Bengaluru
+2025-12-11 11:25:02,819 - ERROR - ERROR for Bengaluru (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Bengaluru
+2025-12-11 11:25:05,909 - ERROR - ERROR for Bengaluru (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Bengaluru
+2025-12-11 11:25:10,577 - ERROR - ERROR for Hyderabad (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Hyderabad
+2025-12-11 11:25:12,395 - ERROR - ERROR for Hyderabad (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Hyderabad
+2025-12-11 11:25:14,919 - ERROR - ERROR for Hyderabad (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Hyderabad
+2025-12-11 11:25:19,588 - ERROR - ERROR for Mumbai (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Mumbai
+2025-12-11 11:25:21,699 - ERROR - ERROR for Mumbai (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Mumbai
+2025-12-11 11:25:24,022 - ERROR - ERROR for Mumbai (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Mumbai
+2025-12-11 11:25:28,504 - ERROR - ERROR for Kolkata (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Kolkata
+2025-12-11 11:25:30,019 - ERROR - ERROR for Kolkata (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Kolkata
+2025-12-11 11:25:32,551 - ERROR - ERROR for Kolkata (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Kolkata
+2025-12-11 11:26:50,308 - ERROR - ERROR for Delhi (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Delhi
+2025-12-11 11:26:51,993 - ERROR - ERROR for Delhi (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Delhi
+2025-12-11 11:26:54,575 - ERROR - ERROR for Delhi (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Delhi
+2025-12-11 11:26:59,413 - ERROR - ERROR for Bengaluru (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Bengaluru
+2025-12-11 11:27:01,250 - ERROR - ERROR for Bengaluru (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Bengaluru
+2025-12-11 11:27:03,848 - ERROR - ERROR for Bengaluru (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Bengaluru
+2025-12-11 11:27:08,415 - ERROR - ERROR for Hyderabad (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Hyderabad
+2025-12-11 11:27:10,233 - ERROR - ERROR for Hyderabad (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Hyderabad
+2025-12-11 11:27:12,966 - ERROR - ERROR for Hyderabad (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Hyderabad
+2025-12-11 11:27:17,638 - ERROR - ERROR for Mumbai (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Mumbai
+2025-12-11 11:27:19,026 - ERROR - ERROR for Mumbai (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Mumbai
+2025-12-11 11:27:21,462 - ERROR - ERROR for Mumbai (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Mumbai
+2025-12-11 11:27:27,077 - ERROR - ERROR for Kolkata (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Kolkata
+2025-12-11 11:27:28,773 - ERROR - ERROR for Kolkata (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Kolkata
+2025-12-11 11:27:31,282 - ERROR - ERROR for Kolkata (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Kolkata
+2025-12-11 11:31:07,522 - ERROR - ERROR for Delhi (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Delhi
+2025-12-11 11:31:09,348 - ERROR - ERROR for Delhi (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Delhi
+2025-12-11 11:31:11,915 - ERROR - ERROR for Delhi (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Delhi
+2025-12-11 11:31:16,453 - ERROR - ERROR for Bengaluru (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Bengaluru
+2025-12-11 11:31:17,824 - ERROR - ERROR for Bengaluru (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Bengaluru
+2025-12-11 11:31:20,330 - ERROR - ERROR for Bengaluru (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Bengaluru
+2025-12-11 11:31:24,752 - ERROR - ERROR for Hyderabad (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Hyderabad
+2025-12-11 11:31:26,168 - ERROR - ERROR for Hyderabad (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Hyderabad
+2025-12-11 11:31:28,749 - ERROR - ERROR for Hyderabad (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Hyderabad
+2025-12-11 11:31:33,153 - ERROR - ERROR for Mumbai (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Mumbai
+2025-12-11 11:31:34,626 - ERROR - ERROR for Mumbai (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Mumbai
+2025-12-11 11:31:38,154 - ERROR - ERROR for Mumbai (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Mumbai
+2025-12-11 11:31:42,781 - ERROR - ERROR for Kolkata (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Kolkata
+2025-12-11 11:31:44,445 - ERROR - ERROR for Kolkata (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Kolkata
+2025-12-11 11:31:46,801 - ERROR - ERROR for Kolkata (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Kolkata
+2025-12-11 11:33:47,250 - ERROR - ERROR for Chennai (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Chennai
+2025-12-11 11:33:49,426 - ERROR - ERROR for Chennai (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Chennai
+2025-12-11 11:33:52,579 - ERROR - ERROR for Chennai (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Chennai
+2025-12-11 11:33:57,251 - ERROR - ERROR for Gurugram (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Gurugram
+2025-12-11 11:33:59,070 - ERROR - ERROR for Gurugram (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Gurugram
+2025-12-11 11:34:01,814 - ERROR - ERROR for Gurugram (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Gurugram
+2025-12-11 11:34:06,323 - ERROR - ERROR for Ghaziabad (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Ghaziabad
+2025-12-11 11:34:07,800 - ERROR - ERROR for Ghaziabad (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Ghaziabad
+2025-12-11 11:34:10,379 - ERROR - ERROR for Ghaziabad (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Ghaziabad
+2025-12-11 11:34:15,164 - ERROR - ERROR for Amritsar (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Amritsar
+2025-12-11 11:34:16,701 - ERROR - ERROR for Amritsar (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Amritsar
+2025-12-11 11:34:19,201 - ERROR - ERROR for Amritsar (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Amritsar
+2025-12-11 11:34:23,690 - ERROR - ERROR for Varanasi (attempt 1): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Varanasi
+2025-12-11 11:34:26,093 - ERROR - ERROR for Varanasi (attempt 2): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Varanasi
+2025-12-11 11:34:29,525 - ERROR - ERROR for Varanasi (attempt 3): 410 Client Error: Gone for url: https://api.openaq.org/v2/latest?city=Varanasi
+2025-12-11 11:40:23,110 - ERROR - ERROR fetching Delhi (Attempt 1): 401 Client Error: Unauthorized for url: https://api.openaq.org/v3/measurements?city=Delhi&limit=100
+2025-12-11 11:40:27,939 - ERROR - ERROR fetching Delhi (Attempt 2): 401 Client Error: Unauthorized for url: https://api.openaq.org/v3/measurements?city=Delhi&limit=100
+2025-12-11 11:40:30,464 - ERROR - ERROR fetching Delhi (Attempt 3): 401 Client Error: Unauthorized for url: https://api.openaq.org/v3/measurements?city=Delhi&limit=100
+2025-12-11 11:40:35,009 - ERROR - ERROR fetching Chennai (Attempt 1): 401 Client Error: Unauthorized for url: https://api.openaq.org/v3/measurements?city=Chennai&limit=100
+2025-12-11 11:40:37,101 - ERROR - ERROR fetching Chennai (Attempt 2): 401 Client Error: Unauthorized for url: https://api.openaq.org/v3/measurements?city=Chennai&limit=100
+2025-12-11 11:40:39,560 - ERROR - ERROR fetching Chennai (Attempt 3): 401 Client Error: Unauthorized for url: https://api.openaq.org/v3/measurements?city=Chennai&limit=100
+2025-12-11 11:40:44,075 - ERROR - ERROR fetching Mumbai (Attempt 1): 401 Client Error: Unauthorized for url: https://api.openaq.org/v3/measurements?city=Mumbai&limit=100
+2025-12-11 11:40:45,926 - ERROR - ERROR fetching Mumbai (Attempt 2): 401 Client Error: Unauthorized for url: https://api.openaq.org/v3/measurements?city=Mumbai&limit=100
+2025-12-11 11:40:48,559 - ERROR - ERROR fetching Mumbai (Attempt 3): 401 Client Error: Unauthorized for url: https://api.openaq.org/v3/measurements?city=Mumbai&limit=100
+2025-12-11 11:40:53,004 - ERROR - ERROR fetching Hyderabad (Attempt 1): 401 Client Error: Unauthorized for url: https://api.openaq.org/v3/measurements?city=Hyderabad&limit=100
+2025-12-11 11:40:54,720 - ERROR - ERROR fetching Hyderabad (Attempt 2): 401 Client Error: Unauthorized for url: https://api.openaq.org/v3/measurements?city=Hyderabad&limit=100
+2025-12-11 11:40:57,500 - ERROR - ERROR fetching Hyderabad (Attempt 3): 401 Client Error: Unauthorized for url: https://api.openaq.org/v3/measurements?city=Hyderabad&limit=100
+2025-12-11 11:41:02,313 - ERROR - ERROR fetching Kolkata (Attempt 1): 401 Client Error: Unauthorized for url: https://api.openaq.org/v3/measurements?city=Kolkata&limit=100
+2025-12-11 11:41:04,278 - ERROR - ERROR fetching Kolkata (Attempt 2): 401 Client Error: Unauthorized for url: https://api.openaq.org/v3/measurements?city=Kolkata&limit=100
+2025-12-11 11:41:06,849 - ERROR - ERROR fetching Kolkata (Attempt 3): 401 Client Error: Unauthorized for url: https://api.openaq.org/v3/measurements?city=Kolkata&limit=100
+2025-12-11 11:56:38,239 - INFO - SUCCESS: Delhi fetched, saved -> C:\Users\murar\Documents\ETL_Apis\data\raw\delhi_raw_20251211T062638Z.json
+2025-12-11 11:56:39,940 - INFO - SUCCESS: Mumbai fetched, saved -> C:\Users\murar\Documents\ETL_Apis\data\raw\mumbai_raw_20251211T062639Z.json
+2025-12-11 11:56:41,501 - INFO - SUCCESS: Bengaluru fetched, saved -> C:\Users\murar\Documents\ETL_Apis\data\raw\bengaluru_raw_20251211T062641Z.json
+2025-12-11 11:56:44,135 - INFO - SUCCESS: Hyderabad fetched, saved -> C:\Users\murar\Documents\ETL_Apis\data\raw\hyderabad_raw_20251211T062644Z.json
+2025-12-11 11:56:45,475 - INFO - SUCCESS: Kolkata fetched, saved -> C:\Users\murar\Documents\ETL_Apis\data\raw\kolkata_raw_20251211T062645Z.json
+2025-12-11 11:56:48,977 - INFO - HTTP Request: POST https://kfahhsirwcbsgtxrjiqc.supabase.co/rest/v1/air_quality_data?columns=%22uv_index%22%2C%22ozone%22%2C%22hour%22%2C%22pm10%22%2C%22nitrogen_dioxide%22%2C%22time%22%2C%22aqi_category%22%2C%22sulphur_dioxide%22%2C%22carbon_monoxide%22%2C%22severity%22%2C%22pm2_5%22%2C%22risk_classification%22%2C%22city%22 "HTTP/2 404 Not Found"
+2025-12-11 11:59:39,899 - INFO - SUCCESS: Delhi fetched, saved -> C:\Users\murar\Documents\ETL_Apis\data\raw\delhi_raw_20251211T062939Z.json
+2025-12-11 11:59:41,797 - INFO - SUCCESS: Mumbai fetched, saved -> C:\Users\murar\Documents\ETL_Apis\data\raw\mumbai_raw_20251211T062941Z.json
+2025-12-11 11:59:43,280 - INFO - SUCCESS: Bengaluru fetched, saved -> C:\Users\murar\Documents\ETL_Apis\data\raw\bengaluru_raw_20251211T062943Z.json
+2025-12-11 11:59:44,909 - INFO - SUCCESS: Hyderabad fetched, saved -> C:\Users\murar\Documents\ETL_Apis\data\raw\hyderabad_raw_20251211T062944Z.json
+2025-12-11 11:59:46,348 - INFO - SUCCESS: Kolkata fetched, saved -> C:\Users\murar\Documents\ETL_Apis\data\raw\kolkata_raw_20251211T062946Z.json
+2025-12-11 11:59:48,504 - INFO - HTTP Request: POST https://kfahhsirwcbsgtxrjiqc.supabase.co/rest/v1/air_quality_data?columns=%22nitrogen_dioxide%22%2C%22hour%22%2C%22pm2_5%22%2C%22sulphur_dioxide%22%2C%22city%22%2C%22severity%22%2C%22ozone%22%2C%22uv_index%22%2C%22carbon_monoxide%22%2C%22time%22%2C%22aqi_category%22%2C%22pm10%22%2C%22risk_classification%22 "HTTP/2 201 Created"
+2025-12-11 11:59:48,662 - INFO - HTTP Request: POST https://kfahhsirwcbsgtxrjiqc.supabase.co/rest/v1/air_quality_data?columns=%22nitrogen_dioxide%22%2C%22hour%22%2C%22pm2_5%22%2C%22sulphur_dioxide%22%2C%22city%22%2C%22severity%22%2C%22ozone%22%2C%22uv_index%22%2C%22carbon_monoxide%22%2C%22time%22%2C%22aqi_category%22%2C%22pm10%22%2C%22risk_classification%22 "HTTP/2 201 Created"
+2025-12-11 11:59:48,741 - INFO - HTTP Request: POST https://kfahhsirwcbsgtxrjiqc.supabase.co/rest/v1/air_quality_data?columns=%22nitrogen_dioxide%22%2C%22hour%22%2C%22pm2_5%22%2C%22sulphur_dioxide%22%2C%22city%22%2C%22severity%22%2C%22ozone%22%2C%22uv_index%22%2C%22carbon_monoxide%22%2C%22time%22%2C%22aqi_category%22%2C%22pm10%22%2C%22risk_classification%22 "HTTP/2 201 Created"
+2025-12-11 11:59:48,892 - INFO - HTTP Request: POST https://kfahhsirwcbsgtxrjiqc.supabase.co/rest/v1/air_quality_data?columns=%22nitrogen_dioxide%22%2C%22hour%22%2C%22pm2_5%22%2C%22sulphur_dioxide%22%2C%22city%22%2C%22severity%22%2C%22ozone%22%2C%22uv_index%22%2C%22carbon_monoxide%22%2C%22time%22%2C%22aqi_category%22%2C%22pm10%22%2C%22risk_classification%22 "HTTP/2 201 Created"
+2025-12-11 11:59:49,009 - INFO - HTTP Request: POST https://kfahhsirwcbsgtxrjiqc.supabase.co/rest/v1/air_quality_data?columns=%22nitrogen_dioxide%22%2C%22hour%22%2C%22pm2_5%22%2C%22sulphur_dioxide%22%2C%22city%22%2C%22severity%22%2C%22ozone%22%2C%22uv_index%22%2C%22carbon_monoxide%22%2C%22time%22%2C%22aqi_category%22%2C%22pm10%22%2C%22risk_classification%22 "HTTP/2 201 Created"
+2025-12-11 11:59:49,065 - INFO - HTTP Request: POST https://kfahhsirwcbsgtxrjiqc.supabase.co/rest/v1/air_quality_data?columns=%22nitrogen_dioxide%22%2C%22hour%22%2C%22pm2_5%22%2C%22sulphur_dioxide%22%2C%22city%22%2C%22severity%22%2C%22ozone%22%2C%22uv_index%22%2C%22carbon_monoxide%22%2C%22time%22%2C%22aqi_category%22%2C%22pm10%22%2C%22risk_classification%22 "HTTP/2 201 Created"
